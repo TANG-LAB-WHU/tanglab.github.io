@@ -119,6 +119,21 @@ undergraduate_researchers:
       - "Algorithm design"
       - "Scientific computing"
     bio: "Zhihong Tang is an undergraduate student (Fall 2025) majoring in Electronic Information at Wuhan University. His primary interests lie in computer science and music. Currently, he is undergoing targeted undergraduate training in the Tang Lab, focusing on coding, algorithm design, and AI for Science, tailored to his background in Electronic Information."
+  - name: "Zixi Tang"
+    last_name: "Tang"
+    order: 6
+    role: "Undergraduate Researcher"
+    affiliation: "Wuhan University"
+    image: "/assets/img/people/UndergraduateResearcher_ZIXITANG.jpg"
+    email: "2748359493@qq.com"
+    website: ""
+    google_scholar: ""
+    github: ""
+    research_interests:
+      - "Mechanical design"
+      - "Embedded systems"
+      - "Robotics and intelligent machinery"
+    bio: "Zixi Tang is an undergraduate student (Fall 2025) majoring in Robotics and Intelligent Machinery at Wuhan University. Her primary interests lie in mechanical design and embedded systems development. Alongside core coursework including Microcomputer Principles and Interfaces and Fundamentals of Materials Science and Engineering, she is currently undergoing targeted undergraduate research training in the Tang Lab."
 
 ##
 
